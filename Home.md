@@ -4,8 +4,10 @@ My chip interfacing project utilized an HCSR04 ultrasonic range sensor. The HCSR
 
 On my project, I used an HCSR04, an LCD, a potentiometer, a breadboard, some wires, and an AtMega328p. The potentiometer helps control the brightness of the LCD as it displays the distance given from the ultrasonic sensor. I used a Styrofoam block as my object that the ultrasonic range sensor was measuring. I then used a ruler, in centimeters, to measure the real distance the object was from the sensor, to make sure it corresponded with the reading on the LCD. 
 
-Here is a link to a photo of my schematic- ![](https://hacksterio.s3.amazonaws.com/uploads/attachments/991583/uploads2ftmp2f55b220bf-26a3-4104-90ed-06694e6b8d432fultrasonic6_W4Yu6O4wLN.png)
+Here is a link to a photo of my schematic- 
 
-Here is a YouTube like to my project's demo- 
+Here is a YouTube like to my project's demo- https://youtu.be/fbzekVAF6TM
+
+Explanation of demo- First, the object is placed 6cm from the sensor, and you can see the LCD displays the distance as 6cm. Then, I move the object to 10cm away, so the LCD reads 10cm. I then move it to 15cm, and lastly back up to 4cm away. 
 
 
