@@ -7,6 +7,7 @@ My chip interfacing project utilized an HC-SR04 ultrasonic range sensor. The HC-
 On my project, I used an HC-SR04, an LCD, a potentiometer, a breadboard, some wires, and an AtMega328p. The potentiometer helps control the brightness of the LCD as it displays the distance given from the ultrasonic sensor. I used a Styrofoam block as my object that the ultrasonic range sensor was measuring. I then used a ruler, in centimeters, to measure the real distance the object was from the sensor, to make sure it corresponded with the reading on the LCD. 
 
 **Links**
+
 Here is a link to a photo of my schematic- https://content.instructables.com/ORIG/FTO/EH0I/IADRDYMW/FTOEH0IIADRDYMW.png?auto=webp&fit=bounds&frame=1&height=1024&width=1024 (please note that I added a potentiometer)
 
 Here is a YouTube like to my project's demo- https://youtu.be/fbzekVAF6TM
